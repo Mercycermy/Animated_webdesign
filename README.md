@@ -197,6 +197,13 @@ This repository is a curated collection of some of the best 3D and animated webs
 - Tech: HTML, CSS, JavaScript
 - Stars: 21
 
+### WebGPU Storm Clouds
+- Repo: https://github.com/anriku-ventures/webgpu-storm-clouds
+- Demo: https://anriku-ventures.github.io/webgpu-storm-clouds/
+- Description: Pause the storm to compare frame times with and without lightning flashes, then inspect the shaders
+- Tech: WebGPU, WGSL, TypeScript
+- Stars: 2
+
 ## Creative UI Experiments
 
 ### Awwwards Landing Page Collection
